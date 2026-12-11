@@ -40,3 +40,7 @@ deduplication state is deliberately not stored here; each blocked task carries
 its own `## Blocker reminders` watermark.
 
 last_serviced_period: 2026-07-27
+
+## Recurring
+
+serviced_period: 2026-07-27

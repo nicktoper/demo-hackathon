@@ -6,7 +6,6 @@ title: "Replace with the REM task title"
 # otherwise the run opens an attended agent session and requires a TTY.
 workflow: namespace/your-workflow
 owner: replace-with-human-name
-assignee: replace-with-agent-type-or-human-name
 ---
 
 ## Description

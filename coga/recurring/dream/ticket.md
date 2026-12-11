@@ -239,3 +239,7 @@ keeps Dream's serviced-period high-water mark here as `last_serviced_period`;
 `log.md` keeps append-only human history.
 
 last_serviced_period: 2026-W31
+
+## Recurring
+
+serviced_period: 2026-W31

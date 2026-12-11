@@ -3,7 +3,6 @@ version = 1
 # Default status for new tasks. Tickets stay `draft` until approved —
 # `coga launch` activates a draft inline, or `coga mark active` activates
 # it without launching.
-default_status = "draft"
 
 # --- Agents ---
 # Agent types. Each defines the CLI binary and how to invoke it.
@@ -144,7 +143,7 @@ build = "launch coga-build"
 # `pick` opens the interactive megalaunch picker — a memorable name for
 # `coga megalaunch --pick`. A trailing directory still scopes it
 # (`coga pick marketing`).
-pick = "megalaunch --pick"
+pick = "launch bootstrap/megalaunch -- --pick"
 # `dream` creates the `recurring/dream/` cleanup task and launches it now —
 # the same path `coga recurring launch dream` takes.
 dream = "recurring launch dream"

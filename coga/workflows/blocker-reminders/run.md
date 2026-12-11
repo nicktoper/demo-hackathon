@@ -3,8 +3,6 @@ name: blocker-reminders/run
 description: One-step script workflow that reminds owners about unresolved task blockers.
 steps:
   - name: remind
-    skills:
-      - coga/blockers/remind
     assignee: agent
 ---
 

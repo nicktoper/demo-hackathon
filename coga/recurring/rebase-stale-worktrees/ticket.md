@@ -74,6 +74,10 @@ section below with its results.
 
 last_serviced_period: 2026-W31
 
+## Recurring
+
+serviced_period: 2026-W31
+
 ## Rebase Run Summary
 
 Run 2026-W31 (2026-07-27). Live set = 1 branch. Nothing rebased, nothing pushed.
