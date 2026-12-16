@@ -2,6 +2,7 @@
 title: Browser automation
 status: active
 owner: nicktoper
+created: 2026-05-28 19:15
 agent: codex
 contexts:
 - browser/api-first

@@ -2,6 +2,7 @@
 title: coga-build
 status: active
 owner: nicktoper
+created: 2026-06-17 09:00
 agent: codex
 contexts: []
 workflow:

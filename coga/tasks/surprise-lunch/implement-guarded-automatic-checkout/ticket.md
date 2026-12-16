@@ -2,6 +2,7 @@
 title: Implement guarded automatic checkout
 status: active
 owner: nicktoper
+created: 2026-07-17 17:05
 agent: codex
 contexts:
   - surprise-lunch/spec

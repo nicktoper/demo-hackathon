@@ -2,6 +2,7 @@
 title: Decide the fate of the seven unreferenced Google ADK skills
 status: active
 owner: nicktoper
+created: 2026-07-27 15:58
 agent: claude
 contexts: []
 workflow:

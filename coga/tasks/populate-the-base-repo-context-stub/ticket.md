@@ -2,6 +2,7 @@
 title: Populate the base repo context stub
 status: active
 owner: nicktoper
+created: 2026-07-20 16:57
 agent: claude
 contexts: []
 workflow:

@@ -2,6 +2,7 @@
 title: Reset the CLI contract ticket to implement and clear the dead worktree
 status: active
 owner: nicktoper
+created: 2026-07-27 15:58
 agent: claude
 contexts: []
 workflow:

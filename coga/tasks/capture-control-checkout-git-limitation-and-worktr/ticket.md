@@ -2,6 +2,7 @@
 title: Capture control-checkout git limitation and worktree recovery as durable context
 status: active
 owner: nicktoper
+created: 2026-07-20 16:57
 agent: claude
 contexts: []
 workflow:

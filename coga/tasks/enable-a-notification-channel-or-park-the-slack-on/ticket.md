@@ -2,6 +2,7 @@
 title: Enable a notification channel or park the Slack-only recurring jobs
 status: active
 owner: nicktoper
+created: 2026-07-27 15:58
 agent: claude
 contexts: []
 workflow:

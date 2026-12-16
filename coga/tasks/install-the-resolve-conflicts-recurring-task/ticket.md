@@ -2,6 +2,7 @@
 title: Install the resolve-conflicts recurring task
 status: active
 owner: nicktoper
+created: 2026-07-27 15:58
 agent: claude
 contexts: []
 workflow:

@@ -2,6 +2,7 @@
 title: 'Fix coga digest state-write clobbering and the Log: commit filter'
 status: active
 owner: nicktoper
+created: 2026-07-27 15:58
 agent: claude
 contexts: []
 workflow:
